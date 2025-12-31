@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GNN Friend Recommender</title>
+</head>
+<body>
+    <h2>Friend Recommendation System (GNN)</h2>
+
+    <form method="post">
+        Name: <input type="text" name="name" required><br><br>
+        DOB: <input type="date" name="dob" required><br><br>
+
+        Hobbies:<br>
+        <input type="checkbox" name="hobbies" value="music"> Music<br>
+        <input type="checkbox" name="hobbies" value="sports"> Sports<br>
+        <input type="checkbox" name="hobbies" value="games"> Games<br>
+        <input type="checkbox" name="hobbies" value="reading"> Reading<br>
+        <input type="checkbox" name="hobbies" value="tech"> Tech<br><br>
+
+        <button type="submit">Find Friends</button>
+    </form>
+
+    {% if recommendations %}
+        <h3>Recommended Friend Node IDs:</h3>
+        <p>{{ recommendations }}</p>
+    {% endif %}
+</body>
+</html>
